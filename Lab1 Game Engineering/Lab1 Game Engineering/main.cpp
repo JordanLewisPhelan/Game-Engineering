@@ -57,12 +57,15 @@ public:
     public:
         // Multiplication
         int multiply(int a, int b) {
-            return a / b; // <BUG_3:>
+            return a * b; // <BUG_3: Bug here was an incorrect symbol, used division symbol when we wanted to multiply. > 
+            // Potential Additional Bug: 
+            // We are using integers, fine by themselves but should we add decimal numbers, makes this inaccurate.
         }
 
         // Division
-        double divide(int a, int b) {
-            return a / b; // <BUG_4: >
+        double divide(double a, double b) {
+            return a / b; // <BUG_4: We are looking for a doubled division value but we are dividing integers - This is a subtle Bug
+                          // as what this wil do is prevent numbers having a decimal point value, which will lead to inaccurate division>
         }
     };
 
