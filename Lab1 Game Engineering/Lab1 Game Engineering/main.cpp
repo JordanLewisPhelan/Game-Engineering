@@ -37,17 +37,18 @@ using namespace std;
 // Bug_0: Content could not be run due to Arithmetic1 having its end parameter be used on a function, not on a class end paramater
 // Bug_0 fix: Removed semi-colon from " { }; "  from the Subtract(int, int) function and added an  "};" just afterwards.
 
+// Bug 1 & Bug 2 are not bugs, they are simply mislabelled/misinputted functions, so we will simply switch their names(same difference as adjusting the signs).
 class Arithmetic1
 {
 public:
-    // Addition
-    int add(int a, int b) {
-        return a - b; // <BUG_1:> 
-    }
-
     // Subtraction
     int subtract(int a, int b) {
-        return a + b; // <BUG_2:>
+        return a - b; // <BUG_1: Currently Substracting inside the Add function ; Fix is the swap sign to ' + '> 
+    }
+
+    // Addition
+    int add(int a, int b) {
+        return a + b; // <BUG_2: Currently Adding inside the Subtract function ; Fix is the swap sign to ' - '>
     }
 };
 
