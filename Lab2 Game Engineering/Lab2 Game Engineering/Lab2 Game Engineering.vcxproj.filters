@@ -15,8 +15,14 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
+    <ClCompile Include="GraphCoverage.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Report.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="run_log.txt" />
   </ItemGroup>
 </Project>

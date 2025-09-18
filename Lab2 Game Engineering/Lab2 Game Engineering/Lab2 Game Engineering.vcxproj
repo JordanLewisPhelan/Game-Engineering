@@ -123,7 +123,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp" />
+    <ClCompile Include="GraphCoverage.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Report.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="run_log.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

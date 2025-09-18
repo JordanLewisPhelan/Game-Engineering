@@ -1,0 +1,44 @@
+Test 1:
+
+Input (a,b)=(0,1)
+Path chosen: N0->N1->N3->N2
+Sum: 1
+Input (a,b)=(6,6)
+Path chosen: N0->N3->N2
+Sum: 12
+Input (a,b)=(11,10)
+Path chosen: N0->N2
+Sum: 21
+[PASS] Example test (a<b)
+[PASS] Example test (a==b)
+[PASS] Example test (a>b)
+
+Test 2:
+
+Input (a,b)=(3,9)
+Path chosen: N0->N1->N3->N2
+Sum: 12
+Input (a,b)=(14,18)
+Path chosen: N0->N1->N3->N2
+Sum: 32
+Input (a,b)=(8,6)
+Path chosen: N0->N2
+Sum: 14
+[FAIL] Example test (a<b)
+[FAIL] Example test (a==b)
+[PASS] Example test (a>b)
+
+Test 3:
+
+Input (a,b)=(-8,9)
+Path chosen: N0->N1->N3->N2
+Sum: 1
+Input (a,b)=(10,11)
+Path chosen: N0->N1->N3->N2
+Sum: 21
+Input (a,b)=(39,60)
+Path chosen: N0->N1->N3->N2
+Sum: 99
+[PASS] Example test (a<b)
+[PASS] Example test (a==b)
+[FAIL] Example test (a>b)
