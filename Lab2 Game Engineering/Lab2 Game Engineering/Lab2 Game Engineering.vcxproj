@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{436e6968-3055-4e20-8616-7041352636de}</ProjectGuid>
-    <RootNamespace>Lab1GameEngineering</RootNamespace>
+    <ProjectGuid>{f02a04f5-7044-4a00-a2b3-d7570f5d2e60}</ProjectGuid>
+    <RootNamespace>Lab2GameEngineering</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
